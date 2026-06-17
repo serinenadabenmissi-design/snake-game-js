@@ -1,0 +1,25 @@
+
+#container{
+    font-family: "permanent marker" ,cursive;
+    text-align: center;
+}
+#game{
+    border: 3px solid;
+    background-color: rgba(163, 255, 163, 0.568);
+    margin: 0;
+}
+#scoretxt{
+    font-size: 4rem;
+    
+}
+#reset{
+    font-size: 2rem;
+    padding: 5px;
+    background-color: rgba(255, 0, 255, 0.541);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+#reset:hover{
+    background-color: rgba(255, 0, 255, 0.74);
+}
